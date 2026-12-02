@@ -1,0 +1,858 @@
+[
+  {
+    "name": "Kobe Bryant",
+    "id": 977,
+    "active": false,
+    "file": "players/kobe-bryant.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/977.png",
+    "width": 1040
+  },
+  {
+    "name": "Michael Jordan",
+    "id": 893,
+    "active": false,
+    "file": "players/michael-jordan.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/893.png",
+    "width": 1040
+  },
+  {
+    "name": "Stephen Curry",
+    "id": 201939,
+    "active": true,
+    "file": "players/stephen-curry.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/201939.png",
+    "width": 1040
+  },
+  {
+    "name": "Hakeem Olajuwon",
+    "id": 165,
+    "active": false,
+    "file": "players/hakeem-olajuwon.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/165.png",
+    "width": 1040
+  },
+  {
+    "name": "Wilt Chamberlain",
+    "id": 76375,
+    "active": false,
+    "file": "players/wilt-chamberlain.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/76375.png",
+    "width": 1040
+  },
+  {
+    "name": "Bill Russell",
+    "id": 78049,
+    "active": false,
+    "file": "players/bill-russell.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/78049.png",
+    "width": 1040
+  },
+  {
+    "name": "George Mikan",
+    "id": 600012,
+    "active": false,
+    "file": "players/george-mikan.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/600012.png",
+    "width": 1040
+  },
+  {
+    "name": "Bob Cousy",
+    "id": 600003,
+    "active": false,
+    "file": "players/bob-cousy.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/600003.png",
+    "width": 1040
+  },
+  {
+    "name": "Bob Pettit",
+    "id": 77847,
+    "active": false,
+    "file": "players/bob-pettit.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/77847.png",
+    "width": 1040
+  },
+  {
+    "name": "Jerry West",
+    "id": 78497,
+    "active": false,
+    "file": "players/jerry-west.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/78497.png",
+    "width": 1040
+  },
+  {
+    "name": "Elgin Baylor",
+    "id": 76127,
+    "active": false,
+    "file": "players/elgin-baylor.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/76127.png",
+    "width": 1040
+  },
+  {
+    "name": "Oscar Robertson",
+    "id": 600015,
+    "active": false,
+    "file": "players/oscar-robertson.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/600015.png",
+    "width": 1040
+  },
+  {
+    "name": "Willis Reed",
+    "id": 77929,
+    "active": false,
+    "file": "players/willis-reed.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/77929.png",
+    "width": 1040
+  },
+  {
+    "name": "John Havlicek",
+    "id": 76970,
+    "active": false,
+    "file": "players/john-havlicek.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/76970.png",
+    "width": 1040
+  },
+  {
+    "name": "Sam Jones",
+    "id": 77196,
+    "active": false,
+    "file": "players/sam-jones.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/77196.png",
+    "width": 1040
+  },
+  {
+    "name": "Walt Frazier",
+    "id": 76750,
+    "active": false,
+    "file": "players/walt-frazier.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/76750.png",
+    "width": 1040
+  },
+  {
+    "name": "Earl Monroe",
+    "id": 600006,
+    "active": false,
+    "file": "players/earl-monroe.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/600006.png",
+    "width": 1040
+  },
+  {
+    "name": "Wes Unseld",
+    "id": 78392,
+    "active": false,
+    "file": "players/wes-unseld.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/78392.png",
+    "width": 1040
+  },
+  {
+    "name": "Elvin Hayes",
+    "id": 76979,
+    "active": false,
+    "file": "players/elvin-hayes.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/76979.png",
+    "width": 1040
+  },
+  {
+    "name": "Rick Barry",
+    "id": 600013,
+    "active": false,
+    "file": "players/rick-barry.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/600013.png",
+    "width": 1040
+  },
+  {
+    "name": "Dave Cowens",
+    "id": 76462,
+    "active": false,
+    "file": "players/dave-cowens.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/76462.png",
+    "width": 1040
+  },
+  {
+    "name": "Kareem Abdul-Jabbar",
+    "id": 76003,
+    "active": false,
+    "file": "players/kareem-abdul-jabbar.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/76003.png",
+    "width": 1040
+  },
+  {
+    "name": "Julius Erving",
+    "id": 76681,
+    "active": false,
+    "file": "players/julius-erving.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/76681.png",
+    "width": 1040
+  },
+  {
+    "name": "Moses Malone",
+    "id": 77449,
+    "active": false,
+    "file": "players/moses-malone.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/77449.png",
+    "width": 1040
+  },
+  {
+    "name": "George Gervin",
+    "id": 76804,
+    "active": false,
+    "file": "players/george-gervin.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/76804.png",
+    "width": 1040
+  },
+  {
+    "name": "Bill Walton",
+    "id": 78450,
+    "active": false,
+    "file": "players/bill-walton.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/78450.png",
+    "width": 1040
+  },
+  {
+    "name": "Pete Maravich",
+    "id": 77459,
+    "active": false,
+    "file": "players/pete-maravich.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/77459.png",
+    "width": 1040
+  },
+  {
+    "name": "Magic Johnson",
+    "id": 77142,
+    "active": false,
+    "file": "players/magic-johnson.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/77142.png",
+    "width": 1040
+  },
+  {
+    "name": "Larry Bird",
+    "id": 1449,
+    "active": false,
+    "file": "players/larry-bird.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/1449.png",
+    "width": 1040
+  },
+  {
+    "name": "Kevin McHale",
+    "id": 1450,
+    "active": false,
+    "file": "players/kevin-mchale.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/1450.png",
+    "width": 1040
+  },
+  {
+    "name": "Robert Parish",
+    "id": 305,
+    "active": false,
+    "file": "players/robert-parish.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/305.png",
+    "width": 1040
+  },
+  {
+    "name": "James Worthy",
+    "id": 1460,
+    "active": false,
+    "file": "players/james-worthy.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/1460.png",
+    "width": 1040
+  },
+  {
+    "name": "Isiah Thomas",
+    "id": 78318,
+    "active": false,
+    "file": "players/isiah-thomas.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/78318.png",
+    "width": 1040
+  },
+  {
+    "name": "Joe Dumars",
+    "id": 247,
+    "active": false,
+    "file": "players/joe-dumars.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/247.png",
+    "width": 1040
+  },
+  {
+    "name": "Dominique Wilkins",
+    "id": 1122,
+    "active": false,
+    "file": "players/dominique-wilkins.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/1122.png",
+    "width": 1040
+  },
+  {
+    "name": "Clyde Drexler",
+    "id": 17,
+    "active": false,
+    "file": "players/clyde-drexler.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/17.png",
+    "width": 1040
+  },
+  {
+    "name": "Charles Barkley",
+    "id": 787,
+    "active": false,
+    "file": "players/charles-barkley.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/787.png",
+    "width": 1040
+  },
+  {
+    "name": "Karl Malone",
+    "id": 252,
+    "active": false,
+    "file": "players/karl-malone.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/252.png",
+    "width": 1040
+  },
+  {
+    "name": "John Stockton",
+    "id": 304,
+    "active": false,
+    "file": "players/john-stockton.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/304.png",
+    "width": 1040
+  },
+  {
+    "name": "Patrick Ewing",
+    "id": 201607,
+    "active": false,
+    "file": "players/patrick-ewing.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/201607.png",
+    "width": 1040
+  },
+  {
+    "name": "David Robinson",
+    "id": 764,
+    "active": false,
+    "file": "players/david-robinson.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/764.png",
+    "width": 1040
+  },
+  {
+    "name": "Scottie Pippen",
+    "id": 937,
+    "active": false,
+    "file": "players/scottie-pippen.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/937.png",
+    "width": 1040
+  },
+  {
+    "name": "Dennis Rodman",
+    "id": 23,
+    "active": false,
+    "file": "players/dennis-rodman.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/23.png",
+    "width": 1040
+  },
+  {
+    "name": "Gary Payton",
+    "id": 56,
+    "active": false,
+    "file": "players/gary-payton.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/56.png",
+    "width": 1040
+  },
+  {
+    "name": "Shawn Kemp",
+    "id": 431,
+    "active": false,
+    "file": "players/shawn-kemp.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/431.png",
+    "width": 1040
+  },
+  {
+    "name": "Reggie Miller",
+    "id": 397,
+    "active": false,
+    "file": "players/reggie-miller.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/397.png",
+    "width": 1040
+  },
+  {
+    "name": "Alonzo Mourning",
+    "id": 297,
+    "active": false,
+    "file": "players/alonzo-mourning.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/297.png",
+    "width": 1040
+  },
+  {
+    "name": "Dikembe Mutombo",
+    "id": 87,
+    "active": false,
+    "file": "players/dikembe-mutombo.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/87.png",
+    "width": 1040
+  },
+  {
+    "name": "Shaquille O'Neal",
+    "id": 406,
+    "active": false,
+    "file": "players/shaquille-o'neal.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/406.png",
+    "width": 1040
+  },
+  {
+    "name": "Penny Hardaway",
+    "id": 358,
+    "active": false,
+    "file": "players/penny-hardaway.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/358.png",
+    "width": 1040
+  },
+  {
+    "name": "Grant Hill",
+    "id": 255,
+    "active": false,
+    "file": "players/grant-hill.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/255.png",
+    "width": 1040
+  },
+  {
+    "name": "Jason Kidd",
+    "id": 467,
+    "active": false,
+    "file": "players/jason-kidd.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/467.png",
+    "width": 1040
+  },
+  {
+    "name": "Steve Nash",
+    "id": 959,
+    "active": false,
+    "file": "players/steve-nash.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/959.png",
+    "width": 1040
+  },
+  {
+    "name": "Allen Iverson",
+    "id": 947,
+    "active": false,
+    "file": "players/allen-iverson.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/947.png",
+    "width": 1040
+  },
+  {
+    "name": "Ray Allen",
+    "id": 951,
+    "active": false,
+    "file": "players/ray-allen.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/951.png",
+    "width": 1040
+  },
+  {
+    "name": "Paul Pierce",
+    "id": 1718,
+    "active": false,
+    "file": "players/paul-pierce.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/1718.png",
+    "width": 1040
+  },
+  {
+    "name": "Vince Carter",
+    "id": 1713,
+    "active": false,
+    "file": "players/vince-carter.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/1713.png",
+    "width": 1040
+  },
+  {
+    "name": "Tracy McGrady",
+    "id": 1503,
+    "active": false,
+    "file": "players/tracy-mcgrady.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/1503.png",
+    "width": 1040
+  },
+  {
+    "name": "Tim Duncan",
+    "id": 1495,
+    "active": false,
+    "file": "players/tim-duncan.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/1495.png",
+    "width": 1040
+  },
+  {
+    "name": "Kevin Garnett",
+    "id": 708,
+    "active": false,
+    "file": "players/kevin-garnett.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/708.png",
+    "width": 1040
+  },
+  {
+    "name": "Dirk Nowitzki",
+    "id": 1717,
+    "active": false,
+    "file": "players/dirk-nowitzki.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/1717.png",
+    "width": 1040
+  },
+  {
+    "name": "Tony Parker",
+    "id": 2225,
+    "active": false,
+    "file": "players/tony-parker.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/2225.png",
+    "width": 1040
+  },
+  {
+    "name": "Manu Ginobili",
+    "id": 1938,
+    "active": false,
+    "file": "players/manu-ginobili.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/1938.png",
+    "width": 1040
+  },
+  {
+    "name": "Pau Gasol",
+    "id": 2200,
+    "active": false,
+    "file": "players/pau-gasol.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/2200.png",
+    "width": 1040
+  },
+  {
+    "name": "Yao Ming",
+    "id": 2397,
+    "active": false,
+    "file": "players/yao-ming.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/2397.png",
+    "width": 1040
+  },
+  {
+    "name": "Carmelo Anthony",
+    "id": 2546,
+    "active": false,
+    "file": "players/carmelo-anthony.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/2546.png",
+    "width": 1040
+  },
+  {
+    "name": "Dwyane Wade",
+    "id": 2548,
+    "active": false,
+    "file": "players/dwyane-wade.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/2548.png",
+    "width": 1040
+  },
+  {
+    "name": "Chris Bosh",
+    "id": 2547,
+    "active": false,
+    "file": "players/chris-bosh.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/2547.png",
+    "width": 1040
+  },
+  {
+    "name": "Dwight Howard",
+    "id": 2730,
+    "active": false,
+    "file": "players/dwight-howard.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/2730.png",
+    "width": 1040
+  },
+  {
+    "name": "Derrick Rose",
+    "id": 201565,
+    "active": false,
+    "file": "players/derrick-rose.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/201565.png",
+    "width": 1040
+  },
+  {
+    "name": "LeBron James",
+    "id": 2544,
+    "active": true,
+    "file": "players/lebron-james.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/2544.png",
+    "width": 1040
+  },
+  {
+    "name": "Kevin Durant",
+    "id": 201142,
+    "active": true,
+    "file": "players/kevin-durant.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/201142.png",
+    "width": 1040
+  },
+  {
+    "name": "Chris Paul",
+    "id": 101108,
+    "active": false,
+    "file": "players/chris-paul.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/101108.png",
+    "width": 1040
+  },
+  {
+    "name": "Russell Westbrook",
+    "id": 201566,
+    "active": false,
+    "file": "players/russell-westbrook.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/201566.png",
+    "width": 1040
+  },
+  {
+    "name": "James Harden",
+    "id": 201935,
+    "active": true,
+    "file": "players/james-harden.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/201935.png",
+    "width": 1040
+  },
+  {
+    "name": "Klay Thompson",
+    "id": 202691,
+    "active": true,
+    "file": "players/klay-thompson.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/202691.png",
+    "width": 1040
+  },
+  {
+    "name": "Draymond Green",
+    "id": 203110,
+    "active": true,
+    "file": "players/draymond-green.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/203110.png",
+    "width": 1040
+  },
+  {
+    "name": "Kawhi Leonard",
+    "id": 202695,
+    "active": true,
+    "file": "players/kawhi-leonard.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/202695.png",
+    "width": 1040
+  },
+  {
+    "name": "Anthony Davis",
+    "id": 203076,
+    "active": true,
+    "file": "players/anthony-davis.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/203076.png",
+    "width": 1040
+  },
+  {
+    "name": "Damian Lillard",
+    "id": 203081,
+    "active": true,
+    "file": "players/damian-lillard.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/203081.png",
+    "width": 1040
+  },
+  {
+    "name": "Kyrie Irving",
+    "id": 202681,
+    "active": true,
+    "file": "players/kyrie-irving.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/202681.png",
+    "width": 1040
+  },
+  {
+    "name": "Paul George",
+    "id": 202331,
+    "active": true,
+    "file": "players/paul-george.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/202331.png",
+    "width": 1040
+  },
+  {
+    "name": "Giannis Antetokounmpo",
+    "id": 203507,
+    "active": true,
+    "file": "players/giannis-antetokounmpo.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/203507.png",
+    "width": 1040
+  },
+  {
+    "name": "Nikola Jokic",
+    "id": 203999,
+    "active": true,
+    "file": "players/nikola-jokic.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/203999.png",
+    "width": 1040
+  },
+  {
+    "name": "Joel Embiid",
+    "id": 203954,
+    "active": true,
+    "file": "players/joel-embiid.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/203954.png",
+    "width": 1040
+  },
+  {
+    "name": "Luka Doncic",
+    "id": 1629029,
+    "active": true,
+    "file": "players/luka-doncic.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629029.png",
+    "width": 1040
+  },
+  {
+    "name": "Jayson Tatum",
+    "id": 1628369,
+    "active": true,
+    "file": "players/jayson-tatum.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628369.png",
+    "width": 1040
+  },
+  {
+    "name": "Jaylen Brown",
+    "id": 1627759,
+    "active": true,
+    "file": "players/jaylen-brown.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/1627759.png",
+    "width": 1040
+  },
+  {
+    "name": "Devin Booker",
+    "id": 1626164,
+    "active": true,
+    "file": "players/devin-booker.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/1626164.png",
+    "width": 1040
+  },
+  {
+    "name": "Donovan Mitchell",
+    "id": 1628378,
+    "active": true,
+    "file": "players/donovan-mitchell.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628378.png",
+    "width": 1040
+  },
+  {
+    "name": "Shai Gilgeous-Alexander",
+    "id": 1628983,
+    "active": true,
+    "file": "players/shai-gilgeous-alexander.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628983.png",
+    "width": 1040
+  },
+  {
+    "name": "Anthony Edwards",
+    "id": 1630162,
+    "active": true,
+    "file": "players/anthony-edwards.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630162.png",
+    "width": 1040
+  },
+  {
+    "name": "Jalen Brunson",
+    "id": 1628973,
+    "active": true,
+    "file": "players/jalen-brunson.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628973.png",
+    "width": 1040
+  },
+  {
+    "name": "Tyrese Haliburton",
+    "id": 1630169,
+    "active": true,
+    "file": "players/tyrese-haliburton.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630169.png",
+    "width": 1040
+  },
+  {
+    "name": "Trae Young",
+    "id": 1629027,
+    "active": true,
+    "file": "players/trae-young.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629027.png",
+    "width": 1040
+  },
+  {
+    "name": "Ja Morant",
+    "id": 1629630,
+    "active": true,
+    "file": "players/ja-morant.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629630.png",
+    "width": 1040
+  },
+  {
+    "name": "Victor Wembanyama",
+    "id": 1641705,
+    "active": true,
+    "file": "players/victor-wembanyama.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641705.png",
+    "width": 1040
+  },
+  {
+    "name": "Paolo Banchero",
+    "id": 1631094,
+    "active": true,
+    "file": "players/paolo-banchero.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631094.png",
+    "width": 1040
+  },
+  {
+    "name": "Cade Cunningham",
+    "id": 1630595,
+    "active": true,
+    "file": "players/cade-cunningham.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630595.png",
+    "width": 1040
+  },
+  {
+    "name": "Cooper Flagg",
+    "id": 1642843,
+    "active": true,
+    "file": "players/cooper-flagg.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642843.png",
+    "width": 1040
+  },
+  {
+    "name": "Chet Holmgren",
+    "id": 1631096,
+    "active": true,
+    "file": "players/chet-holmgren.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631096.png",
+    "width": 1040
+  },
+  {
+    "name": "Alperen Sengun",
+    "id": 1630578,
+    "active": true,
+    "file": "players/alperen-sengun.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630578.png",
+    "width": 1040
+  },
+  {
+    "name": "Karl-Anthony Towns",
+    "id": 1626157,
+    "active": true,
+    "file": "players/karl-anthony-towns.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/1626157.png",
+    "width": 1040
+  },
+  {
+    "name": "Bam Adebayo",
+    "id": 1628389,
+    "active": true,
+    "file": "players/bam-adebayo.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628389.png",
+    "width": 1040
+  },
+  {
+    "name": "Domantas Sabonis",
+    "id": 1627734,
+    "active": true,
+    "file": "players/domantas-sabonis.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/1627734.png",
+    "width": 1040
+  },
+  {
+    "name": "De'Aaron Fox",
+    "id": 1628368,
+    "active": true,
+    "file": "players/de'aaron-fox.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628368.png",
+    "width": 1040
+  },
+  {
+    "name": "Tyrese Maxey",
+    "id": 1630178,
+    "active": true,
+    "file": "players/tyrese-maxey.png",
+    "source": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630178.png",
+    "width": 1040
+  }
+]
