@@ -1,3 +1,3 @@
 NBA 2K17 MyTEAM community archive
 https://github.com/jpallen2828/nba-2k17-myteam-viewer/releases
-Only numeric archive IDs included. Original PNG bytes preserved.
+Only numeric archive IDs included. Card images are losslessly optimized; decoded RGBA pixels are preserved.

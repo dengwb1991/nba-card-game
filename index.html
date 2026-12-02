@@ -12014,7 +12014,7 @@ function renderPerson(p,source,animate=false){
   card.className='card rarity-frame '+grade+(reveal?' hold':'');
   renderCardStack(source==='home'&&revealTotal>1?revealTotal:0,reveal);
   card.innerHTML='<div class="card-body"><i class="edge" style="--z:-2px"></i><div class="card-back"></div><div class="card-inner"><img class="nba-art"><div class="foil-skin"><i></i></div><h2 class="nba-sr" id="personName" tabindex="-1"></h2></div></div>';
-  const pic=card.querySelector('img');pic.src=assetRoot+p.file;pic.alt=p.name+' · '+p.gem+' · '+p.score+' OVR';
+  const slot=card.querySelector('img');const pic=warmArt(p).image;pic.className='nba-art';slot.replaceWith(pic);if(source==='home'&&revealQueue.length)warmArt(revealQueue[0]);pic.alt=p.name+' · '+p.gem+' · '+p.score+' OVR';
   byId('personName').textContent=p.name;
   if(reveal&&p.tier)prepareCardBackArt();
   byId('resultBackLabel').textContent=source==='binder'?'返回图鉴':source==='gift'?'返回':'返回开包';
@@ -12313,7 +12313,29 @@ function parkPending(){ // set the pre-drawn pack aside, untouched, until the pl
   if(!pending||!save.pending)return;
   (save.parked??={})[save.pending.pack??'base:1']=save.pending;pending=null;save.pending=null;
 }
+// Keep only the current and upcoming NBA card decodes warm on mobile.
+const artCache=new Map();
+function warmArt(person){
+  if(artCache.has(person.file))return artCache.get(person.file);
+  const image=new Image();image.decoding='async';image.fetchPriority='high';
+  const loaded=new Promise(resolve=>{image.onload=()=>resolve(true);image.onerror=()=>resolve(false);});
+  image.src=assetRoot+person.file;
+  const ready=image.decode?image.decode().then(()=>true,()=>loaded):loaded;
+  const entry={image,ready};artCache.set(person.file,entry);
+  ready.then(ok=>{if(!ok && artCache.get(person.file)===entry)artCache.delete(person.file);});
+  if(artCache.size>3)artCache.delete(artCache.keys().next().value);
+  return entry;
+}
+async function waitForArt(person){
+  let timer;
+  try{return await Promise.race([warmArt(person).ready,new Promise(resolve=>{timer=setTimeout(()=>resolve(false),6000);})]);}
+  finally{clearTimeout(timer);}
+}
 function createPending(){
+  choosePending();
+  if(pending)warmArt(pending);
+}
+function choosePending(){
   if(pending&&(save.pending?.pack??'base:1')!==save.currentPack)parkPending();
   if(pending)return;
   const parked=save.parked?.[save.currentPack];
@@ -12376,6 +12398,7 @@ function beginGrip(event){
   cancelTearFrame();
   clickBlocked=false;
   dismissGuide();
+  createPending();
   const control=event.currentTarget;
   const width=control.getBoundingClientRect().width;
   grip={id:event.pointerId,x:event.clientX,y:event.clientY,start:progress,control,active:false,
@@ -12528,7 +12551,8 @@ function finishPack(){
   stage.classList.add('opening');
   pack3d.flyStart=performance.now();wakePack();
   const best=Math.max(person.tier,...revealQueue.map(who=>who.tier));
-  window.setTimeout(()=>{
+  window.setTimeout(async()=>{
+    await waitForArt(person);
     stage.classList.remove('opening');
     pack3d.flyStart=0;
     pending=null;
@@ -12678,6 +12702,11 @@ async function advanceResult(direction=-1){
   if(!canAdvanceResult())return;
   if(!revealQueue.length&&resultSource!=='home'){sfx('tick');prepareNext();return;}
   cardStage.classList.add('advancing');
+  const upcoming=revealQueue[0],previous=viewed;
+  if(upcoming){
+    await waitForArt(upcoming);
+    if(screen!=='result'||viewed!==previous||revealQueue[0]!==upcoming){cardStage.classList.remove('advancing');return;}
+  }
   sfx(revealQueue.length?'flip':'tick');
   try{
     if(!motion.matches&&typeof card.animate==='function'){
